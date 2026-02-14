@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+    text-align: center;
+    background: linear-gradient(to bottom, #e0f4ff, #b3e5fc);
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #1b4965;
+}
+
+/* Envelope */
+.envelope-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.envelope {
+    position: relative;
+    width: 260px;
+    height: 180px;
+    cursor: pointer;
+}
+
+.envelope-body {
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.envelope-top {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 130px solid transparent;
+    border-right: 130px solid transparent;
+    border-bottom: 90px solid #90caf9;
+    top: -90px;
+}
+
+.open-text {
+    position: absolute;
+    width: 100%;
+    top: 70px;
+    font-weight: 600;
+}
+
+/* Buttons */
+.main-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    background: #4dabf7;
+    color: white;
+    font-size: 15px;
+}
+
+/* Hidden */
+.hidden {
+    display: none;
+}
+
+/* Gallery */
+.photo-container img {
+    width: 85%;
+    max-width: 350px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Floating Hearts */
+.floating-hearts span {
+    position: fixed;
+    bottom: -50px;
+    font-size: 20px;
+    animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-120vh);
+        opacity: 0;
+    }
+}
